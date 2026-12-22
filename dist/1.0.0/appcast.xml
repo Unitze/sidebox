@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>local.sidebox.mac</sparkle:bundleIdentifier>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 03:21:31 +0900</pubDate>
+            <pubDate>Wed, 23 Dec 2026 08:10:22 +0900</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/unitze/sidebox/releases/download/v1.0.0/Sidebox-1.0.0.dmg" length="2301943" type="application/octet-stream" sparkle:edSignature="coD0wA3FiPoRkxZhiPk/+LAmggMCbJwZNpjd26CigEtH7RCXzU6lXBYd4Wmcme53+LKuoKkOxuSzZ9eiVG+OBQ=="></enclosure>
+            <enclosure url="https://github.com/unitze/sidebox/releases/download/v1.0.0/Sidebox-1.0.0.dmg" length="2281072" type="application/octet-stream" sparkle:edSignature="+txSrWySiHzO7HF/o4tkfxiSWKunH//gCG41bmX29Vt9eRMO42JJBg6Dir4umL+Dmb0OnWm2VEuLiXwmvqv2Dw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QuVEB5L6kuFeiVFa+qC0zuLOB3y4F0lWY8Ujffnun3+zGNBpm3ROfwM+MESPneHFJOa16dKwboLxcxL6l9x9AA==
+edSignature: jnyU+m8RyJg2H2N0wyOEnd2zMsV7wV1V8q963QYeyGZouRrWo23OuztvnU2TZ2vH8OOAWHPq43bHYE23F+71Cg==
 length: 1194
 -->

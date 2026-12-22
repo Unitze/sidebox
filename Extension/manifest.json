@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Sidebox Connect",
+  "version": "1.0.0",
+  "description": "Search tabs and optionally share player and quota information with Sidebox on this Mac.",
+  "permissions": ["tabs", "nativeMessaging", "storage", "scripting"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {"scripts":["background.js"]},
+  "action":{"default_popup":"options.html"},
+  "browser_specific_settings":{"gecko":{"id":"sidebox@local.sidebox.mac","strict_min_version":"121.0"}}
+}

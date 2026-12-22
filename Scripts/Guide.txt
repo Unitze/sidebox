@@ -1,0 +1,16 @@
+Sidebox • macOS 14+ / Apple Silicon
+日本語
+画面の左端または右端にポインタを置きます。⌃⌥← / ⌃⌥→ でも表示できます。⌥Tabでアプリを巡回し、⌥を離すと確定します。Escで戻る・閉じる。設定と終了はメニューバーの3分割アイコンです。
+件数の付いたアプリをクリックすると展開します。行を右へドラッグして固定し、左で解除。右クリックでも操作できます。右側のカードはドラッグで並び替え、＋で表示を変更します。
+設定で「ブラウザタブ」を有効にし、macOSで対象ブラウザの自動操作を許可します。ウィンドウの列挙と選択はシステム設定 → プライバシーとセキュリティ → アクセシビリティでSideboxを追加します。権限変更後はパネルを開き直してください。
+履歴、ピン、前回のアプリとタブ、使用時間をこのMacに保存します。ブラウザの自動操作でプライベートタブを区別できない場合があります。機密タブがある場合はタブ連携をオフにしてください。ブラウザ拡張はプライベートタブを除外します。使用量連携は既定でオフです。
+音楽はミュージック、Spotify、ブラウザ拡張、TV、QuickTime Playerに対応するコードを含みます。複数の再生時はカードの…から変更。QuickTimeの左右ボタンは15秒移動です。カレンダーは当日・翌日の予定を表示し、1時間の予定を作成できます。
+Ciderは設定の「連携」から接続します。AI使用量の取得にはNode.js 22以降と、ログイン済みのCodex CLIまたはClaude Codeが必要です。ブラウザ拡張機能は別途導入が必要です。
+
+English
+Hover at either edge or press Control–Option–Left / Right. Hold Option and press Tab to cycle, release Option to switch. Escape goes back or closes. Use the three-column menu bar icon for settings and quit.
+Click a counted app to expand it. Drag a row right to pin and left to unpin, or use its context menu. Drag cards to reorder. Use + to change visibility.
+Enable Browser tabs in Settings, then grant Automation for each supported browser. Grant Accessibility for window switching. Reopen the panel after permission changes.
+History, pins, session and activity are stored locally. Native browser scripting may include private tabs. Disable tab integration if needed. The extension excludes private tabs. AI integrations are off by default.
+Use the music card menu to switch between active sources until the panel closes. QuickTime buttons skip 15 seconds. The calendar shows today and tomorrow and can add one-hour events.
+Connect Cider in Settings → Integrations. AI usage requires Node.js 22 or later and a signed-in Codex CLI or Claude Code. Browser extensions are installed separately.

@@ -1,0 +1,11 @@
+.DS_Store
+/Sidebox.app/
+/dist/
+/.build/
+/DerivedData/
+*.zip
+*.dmg
+*.p12
+*.pem
+.env
+.env.*

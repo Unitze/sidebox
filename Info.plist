@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Sidebox</string>
+<key>CFBundleIconFile</key><string>Sidebox.icns</string>
+<key>CFBundleName</key><string>Sidebox</string>
+<key>CFBundleIdentifier</key><string>local.sidebox.mac</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>en</string><string>ja</string></array>
+<key>SUFeedURL</key><string>https://github.com/unitze/sidebox/releases/latest/download/appcast.xml</string>
+<key>SUPublicEDKey</key><string>hgTCb5bB3LG5Qu1B8sy28Hx6TnzyvT1dsA7miOxvtp0=</string>
+<key>SUEnableAutomaticChecks</key><true/>
+<key>SUScheduledCheckInterval</key><integer>86400</integer>
+<key>SUAutomaticallyUpdate</key><false/>
+<key>SUVerifyUpdateBeforeExtraction</key><true/>
+<key>SURequireSignedFeed</key><true/>
+<key>SURequireFeedBundleIdentifier</key><true/>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSUIElement</key><true/>
+<key>NSAppleEventsUsageDescription</key><string>Read and select browser tabs and control music playback. タブの選択と音楽の操作に使います。</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Show your agenda and add events. 予定の表示と追加に使います。</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+</dict></plist>

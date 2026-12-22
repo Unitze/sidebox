@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Sidebox Connect",
+  "version": "1.0.0",
+  "description": "Search tabs and optionally share player and quota information with Sidebox on this Mac.",
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "storage",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "options.html"
+  }
+}
